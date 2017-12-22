@@ -8,12 +8,16 @@ options snd slots=snd-usb-audio,snd-bcm2835
 
 ## No sound during splash screen fix
 
-Edit `/etc/init.d/asplashscreen` and search for `omxplayer -o both -b --layer 10000 "$line"`
+`sudo nano /etc/init.d/asplashscreen` 
+
+search for `omxplayer -o both -b --layer 10000 "$line"`
 
 Change "both" to "alsa"
 
 ## Use hotkeys for volume
 
-Edit `/opt/retropie/configs/all/retroarch.cfg` and update the following:
+`sudo nano /opt/retropie/configs/all/retroarch.cfg`
+
+update the following:
 
 `input_volume_up` and `input_volume_down` to the keys you prefer
