@@ -16,4 +16,4 @@ Next, change the font for the console to be legible for a smaller screen.
 sudo dpkg-reconfigure console-setup
 ```
 
-Select UTF-8 > Guess optimal character set > Terminus > 10x20 (framebuffer only)
+Select UTF-8 > Guess optimal character set > Terminus > 12x24 (framebuffer only)
