@@ -28,6 +28,7 @@ Launch Retropie config
 Add this to the end of the file:
 
 ```bash
+# Disable Pi Status LED
 dtparam=act_led_trigger=none
 dtparam=act_led_activelow=on
 ```
