@@ -3,7 +3,7 @@
 First, connect to the pi and download the mp4 to the splashscreens directory/
 
 ```bash
-cd RetroPie/splashscreens
+cd ~/RetroPie/splashscreens
 wget https://github.com/mrdink/gameboy-zero-setup/raw/master/splashscreens/GBZ-Splash-Screen.mp4
 ```
 
