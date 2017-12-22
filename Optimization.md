@@ -1,4 +1,4 @@
-[Source](http://www.sudomod.com/forum/viewtopic.php?f=43&t=4258#p46032)
+[Credit to YaYa](http://www.sudomod.com/forum/viewtopic.php?f=43&t=4258#p46032)
 
 # Remove Samba shares
 
