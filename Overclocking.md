@@ -3,6 +3,7 @@
 Add the following to the end of this file:
 
 ```bash
+# Overclocking
 arm_freq=1000
 gpu_freq=500
 core_freq=500
