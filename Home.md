@@ -15,8 +15,8 @@ I normally buy 32GB but honestly you can get away with 16GB unless you're loadin
 ## Case
 
 * [Retro Modding (Unbranded)](https://www.retromodding.com/collections/gameboy/products/game-boy-shell?variant=35389315597)
-* [Retro Modding (Gameboy Logo)][https://www.retromodding.com/products/game-boy-budget-shell]
-* [Handheld Legend(https://handheldlegend.com/collections/dmg/products/game-boy-dmg-shell)
+* [Retro Modding (Gameboy Logo)](https://www.retromodding.com/products/game-boy-budget-shell)
+* [Handheld Legend](https://handheldlegend.com/collections/dmg/products/game-boy-dmg-shell)
 * [Amazon](https://smile.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=gameboy+shell)
 * [eBay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313.TR3.TRC1.A0.H0.Xgameboy+dmg+shell.TRS0&_nkw=gameboy+dmg+shell&_sacat=0)
 
