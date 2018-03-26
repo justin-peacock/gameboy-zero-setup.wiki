@@ -23,7 +23,7 @@ I normally buy 32GB but honestly you can get away with 16GB unless you're loadin
 ## Buttons
 
 * [Retro Modding (Gameboy-style)](https://www.retromodding.com/collections/gameboy/products/game-boy-buttons?variant=35390775885)
-* [Retro Modding (NES-style)(https://www.retromodding.com/collections/gameboy/products/game-boy-buttons-nes-style?variant=35391762381)
+* [Retro Modding (NES-style)](https://www.retromodding.com/collections/gameboy/products/game-boy-buttons-nes-style?variant=35391762381)
 * [Handheld Legend](https://handheldlegend.com/collections/dmg/products/game-boy-dmg-2-part-buttons)
 
 
