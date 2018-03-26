@@ -16,14 +16,25 @@ I normally buy 32GB but honestly you can get away with 16GB unless you're loadin
 
 * [Retro Modding (Unbranded)](https://www.retromodding.com/collections/gameboy/products/game-boy-shell?variant=35389315597)
 * [Retro Modding (Gameboy Logo)][https://www.retromodding.com/products/game-boy-budget-shell]
+* [Handheld Legend(https://handheldlegend.com/collections/dmg/products/game-boy-dmg-shell)
 * [Amazon](https://smile.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=gameboy+shell)
 * [eBay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313.TR3.TRC1.A0.H0.Xgameboy+dmg+shell.TRS0&_nkw=gameboy+dmg+shell&_sacat=0)
 
 ## Buttons
 
+* [Retro Modding (Gameboy-style)](https://www.retromodding.com/collections/gameboy/products/game-boy-buttons?variant=35390775885)
+* [Retro Modding (NES-style)(https://www.retromodding.com/collections/gameboy/products/game-boy-buttons-nes-style?variant=35391762381)
+* [Handheld Legend](https://handheldlegend.com/collections/dmg/products/game-boy-dmg-2-part-buttons)
+
+
 ## Screen
 
-## Screen Border
+## Screen Glass
+
+* [Handheld Legend](https://handheldlegend.com/collections/frontpage/products/game-boy-zero-glass-screen)
+* [Retro Modding](https://www.retromodding.com/collections/gameboy-zero/products/gameboy-zero-black-3mm-border-glass-screen-with-adhesive?variant=39922306829) - Thick 3mm border
+* [kitsch-bent](http://store.kitsch-bent.com/product/glass-replacement-screens) - Thin 1mm border
+* [RetroPie Handhelds](https://retropiehandhelds.com/product/custom-gameboy-zero-glass-screen-border)
 
 ## 4 Button PCB
 
