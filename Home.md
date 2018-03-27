@@ -69,8 +69,13 @@ All these batteries listed will fit in your battery bay without modification.
 ## USB DAC
 
 * [PCM2704](https://smile.amazon.com/gp/product/B076PB495T/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* [Sabrent](https://smile.amazon.com/gp/product/B00IRVQ0F8/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 
 ## Speaker
+
+* [Game Boy Speaker (Handheld Legend)](https://handheldlegend.com/collections/dmg/products/game-boy-speaker)
+* [uxcell Metal Shell Round Internal Magent Speaker 2W 8 Ohm 4Pcs](https://smile.amazon.com/gp/product/B0177ABRQ6/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* [Veco 28mm 2w 8ohm Bass Speaker](https://www.jqsabers.com/product/veco-28mm-2w-8ohm-base-speaker/)
 
 # Misc
 
