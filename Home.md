@@ -29,6 +29,9 @@ I normally buy 32GB but honestly you can get away with 16GB unless you're loadin
 
 ## Screen
 
+* [BW](https://smile.amazon.com/gp/product/B0045IIZKU/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) - requires modding for 5v but super fast on shipping.
+* [GearBest](https://www.gearbest.com/development-boards/pp_29447.html) - great quality screen and no need for modding, but terribly slow shipping.
+
 ## Screen Glass
 
 * [Handheld Legend](https://handheldlegend.com/collections/frontpage/products/game-boy-zero-glass-screen)
@@ -38,9 +41,21 @@ I normally buy 32GB but honestly you can get away with 16GB unless you're loadin
 
 ## 4 Button PCB
 
+* [8bitoldies](https://smile.amazon.com/Button-Gameboy-DMG-01DIY-Grounds-Game-Boy/dp/B01JKJCQVM/ref=sr_1_1?s=videogames&ie=UTF8&qid=1522158727&sr=1-1&keywords=gameboy+pcb&dpID=4197rU9vjCL&preST=_SX300_QL70_&dpSrc=srch) - fairly inexpensive PCB with fast shipping
+* [common ground dmg button pcb (A/B/X/Y version)](http://store.kitsch-bent.com/product/common-ground-dmg-button-pcb-a-b-x-y-version) - I really like this board since it's has L1/L2/R1/R2 available.
+* [eBay](https://www.ebay.com/itm/Game-Boy-Zero-GameBoy-DMG-01-4-Button-PCB-DIY-Pi-Zero-Mod-Kit-BRAND-NEW/192370500703?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2060353.m2749.l2649) - I recently bought a couple of these. Great price and fast shipping.
+
 ## Battery
 
+All these batteries listed will fit in your battery bay without modification.
+
+* [3.7V 3000mAh 105151 Li-ion Rechargeable Lithium Polymer Li-Po Battery](https://smile.amazon.com/gp/product/B0798BB6PS/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
+* [3.7V 4000mAh 125050 Li-ion Rechargeable Lithium Polymer Li-Po Battery](https://smile.amazon.com/gp/product/B0798KQ8MP/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
+
 ## Powerboost
+
+* [Mini USB to USB Power Supply | 3.7V Li-ion | Charging (Handheld Legend)](https://handheldlegend.com/collections/game-boy-zero/products/mini-usb-to-usb-power-supply-3-7v-li-ion-charging)
+* [PowerBoost 1000 Charger - Rechargeable 5V Lipo USB Boost @ 1A - 1000C (Amazon)](https://smile.amazon.com/PowerBoost-1000-Charger-Rechargeable-Boost/dp/B01BMRBTH2/ref=sr_1_2?ie=UTF8&qid=1522159197&sr=8-2&keywords=powerboost+1000c&dpID=51Dp4UjgvJL&preST=_SX300_QL70_&dpSrc=srch)
 
 ## USB Breakout
 
