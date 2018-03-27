@@ -56,12 +56,19 @@ All these batteries listed will fit in your battery bay without modification.
 
 * [Mini USB to USB Power Supply | 3.7V Li-ion | Charging (Handheld Legend)](https://handheldlegend.com/collections/game-boy-zero/products/mini-usb-to-usb-power-supply-3-7v-li-ion-charging)
 * [PowerBoost 1000 Charger - Rechargeable 5V Lipo USB Boost @ 1A - 1000C (Amazon)](https://smile.amazon.com/PowerBoost-1000-Charger-Rechargeable-Boost/dp/B01BMRBTH2/ref=sr_1_2?ie=UTF8&qid=1522159197&sr=8-2&keywords=powerboost+1000c&dpID=51Dp4UjgvJL&preST=_SX300_QL70_&dpSrc=srch)
+* [PowerBoost 1000 Charger - Rechargeable 5V Lipo USB Boost @ 1A - 1000C (adafruit)](https://www.adafruit.com/product/2465)
 
 ## USB Breakout
 
+* [Amazon](https://smile.amazon.com/gp/product/B0183KF7TM/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+
 ## USB Hub
 
+* [USB 2.0 High Speed Hub Cable 4-Port (2 Pack)](https://smile.amazon.com/gp/product/B076M3L13R/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - I recommend these to everyone since the board is pretty small and easy to work with.
+
 ## USB DAC
+
+* [PCM2704](https://smile.amazon.com/gp/product/B076PB495T/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 
 ## Speaker
 
