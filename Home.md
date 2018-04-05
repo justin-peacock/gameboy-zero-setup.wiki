@@ -68,8 +68,8 @@ All these batteries listed will fit in your battery bay without modification.
 
 ## USB DAC
 
-* [PCM2704](https://smile.amazon.com/gp/product/B076PB495T/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
-* [Sabrent](https://smile.amazon.com/gp/product/B00IRVQ0F8/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* [PCM2704](https://smile.amazon.com/gp/product/B076PB495T/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - Pricey but no need for an amp.
+* [Sabrent](https://smile.amazon.com/gp/product/B00IRVQ0F8/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - Cheap and a small board but needs an amp.
 
 ## Speaker
 
