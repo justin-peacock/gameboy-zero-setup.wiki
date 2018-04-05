@@ -81,7 +81,7 @@ All these batteries listed will fit in your battery bay without modification.
 
 ## JST Cables
 
-Great for connected the sides of the case rather than having them always connected.
+Great for connecting the sides of the case rather than having them always connected.
 
 * [eBay](https://www.ebay.com/itm/50-SETS-Mini-Micro-JST-2-0-PH-2-Pin-Connector-plug-with-Wires-Cables-300MM/253049144901?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2060353.m2749.l2649) - Fits battery JST
 * [Amazon](https://smile.amazon.com/gp/product/B06WGM9W7S/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - Smaller
