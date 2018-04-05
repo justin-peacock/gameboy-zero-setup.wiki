@@ -79,6 +79,14 @@ All these batteries listed will fit in your battery bay without modification.
 
 # Misc
 
-## JST Cable
+## JST Cables
+
+Great for connected the sides of the case rather than having them always connected.
+
+* [eBay](https://www.ebay.com/itm/50-SETS-Mini-Micro-JST-2-0-PH-2-Pin-Connector-plug-with-Wires-Cables-300MM/253049144901?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2060353.m2749.l2649) - Fits battery JST
+* [Amazon](https://smile.amazon.com/gp/product/B06WGM9W7S/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - Smaller
 
 ## Tactile Switches
+
+* [Hilitchi 200-Pcs 6 x 6mm Tactile Push Button Switch Micro Momentary Tact Assortment Kit - 10 Value / 4 Pins](https://smile.amazon.com/gp/product/B071KX71SV/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - Assortment of tactile switches.
+* [100 Pcs 6 x 6 x 9mm Tactile Tact Push Button Switch 4 Pin DIP](https://smile.amazon.com/gp/product/B008DS1F6E/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
