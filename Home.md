@@ -2,6 +2,7 @@
 
 ## Raspberry Pi
 
+* [PiShop.us](https://www.pishop.us/product/raspberry-pi-zero-w/) - I recently bought from this vendor and shipping was really fast.
 * [Adafruit](https://www.adafruit.com/product/3400)
 * [Amazon Kit](https://www.amazon.com/CanaKit-Raspberry-Wireless-Official-Supply/dp/B071L2ZQZX/ref=sr_1_3?s=electronics&ie=UTF8&qid=1522097910&sr=1-3&keywords=raspberry+pi+zero+w&dpID=51zutywP8gL&preST=_SY300_QL70_&dpSrc=srch) - Buying kits are sometimes nice because it comes with a power cable and other items you may need.
 * [CanaKit](https://www.canakit.com/raspberry-pi-zero-wireless.html)
