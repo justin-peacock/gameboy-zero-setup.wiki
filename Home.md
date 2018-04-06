@@ -37,6 +37,11 @@ I normally buy 32GB but honestly you can get away with 16GB unless you're loadin
 * [BW](https://smile.amazon.com/gp/product/B0045IIZKU/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) - requires modding for 5v but super fast on shipping.
 * [GearBest](https://www.gearbest.com/development-boards/pp_29447.html) - great quality screen and no need for modding, but terribly slow shipping.
 
+## Screen Bracket
+
+* [HoolyHoo's AIO bracket for Kite's SAIO Board](https://www.sudomod.com/forum/viewtopic.php?f=27&t=2553)
+* [Gameboy Zero LCD Mounting Bracket](https://www.thingiverse.com/thing:2311662)
+
 ## Screen Glass
 
 * [Handheld Legend](https://handheldlegend.com/collections/frontpage/products/game-boy-zero-glass-screen)
@@ -49,6 +54,10 @@ I normally buy 32GB but honestly you can get away with 16GB unless you're loadin
 * [8bitoldies](https://smile.amazon.com/Button-Gameboy-DMG-01DIY-Grounds-Game-Boy/dp/B01JKJCQVM/ref=sr_1_1?s=videogames&ie=UTF8&qid=1522158727&sr=1-1&keywords=gameboy+pcb&dpID=4197rU9vjCL&preST=_SX300_QL70_&dpSrc=srch) - fairly inexpensive PCB with fast shipping
 * [common ground dmg button pcb (A/B/X/Y version)](http://store.kitsch-bent.com/product/common-ground-dmg-button-pcb-a-b-x-y-version) - I really like this board since it's has L1/L2/R1/R2 available.
 * [eBay](https://www.ebay.com/itm/Game-Boy-Zero-GameBoy-DMG-01-4-Button-PCB-DIY-Pi-Zero-Mod-Kit-BRAND-NEW/192370500703?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2060353.m2749.l2649) - I recently bought a couple of these. Great price and fast shipping.
+
+## Power Strip
+
+* [Power Strip for GBZ Project](https://oshpark.com/shared_projects/tQqjx16m)
 
 ## Battery
 
