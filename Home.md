@@ -26,6 +26,10 @@ I normally buy 32GB but honestly you can get away with 16GB unless you're loadin
 * [Retro Modding (NES-style)](https://www.retromodding.com/collections/gameboy/products/game-boy-buttons-nes-style?variant=35391762381)
 * [Handheld Legend](https://handheldlegend.com/collections/dmg/products/game-boy-dmg-2-part-buttons)
 
+## Conductive Buttons
+
+* [AliExpress](https://www.aliexpress.com/item/YX-024-1-50sets-Silicone-Rubber-Conductive-Buttons-A-B-D-pad-for-Gameboy-Classic-GB/32798904926.html?spm=2114.search0204.3.15.33883a4deHbuLm&ws_ab_test=searchweb0_0,searchweb201602_3_10152_10151_10065_10344_10068_10130_10324_10342_10547_10325_10343_10546_10340_10548_10341_10545_10696_10084_10083_10618_10307_10313_10059_5711218_10534_100031_10103_5722418_5711318_10624_10623_10622_10621_10620_10810_10811,searchweb201603_25,ppcSwitch_7_ppcChannel&algo_expid=f1976178-5024-46b9-ae8f-7345935559c7-2&algo_pvid=f1976178-5024-46b9-ae8f-7345935559c7&priceBeautifyAB=0)
+
 
 ## Screen
 
@@ -90,3 +94,4 @@ Great for connecting the sides of the case rather than having them always connec
 
 * [Hilitchi 200-Pcs 6 x 6mm Tactile Push Button Switch Micro Momentary Tact Assortment Kit - 10 Value / 4 Pins](https://smile.amazon.com/gp/product/B071KX71SV/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - Assortment of tactile switches.
 * [100 Pcs 6 x 6 x 9mm Tactile Tact Push Button Switch 4 Pin DIP](https://smile.amazon.com/gp/product/B008DS1F6E/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* [Tactile Caps](https://www.aliexpress.com/item/New-50Pcs-lot-Tactile-Push-Button-Switch-Cap-to-6mm-6mm-Self-locking-Switch-Button-Cap/32811136656.html?spm=a2g0s.8937460.0.0.AZNGY1)
