@@ -89,7 +89,7 @@ All these batteries listed will fit in your battery bay without modification.
 
 * [Game Boy Speaker (Handheld Legend)](https://handheldlegend.com/collections/dmg/products/game-boy-speaker)
 * [uxcell Metal Shell Round Internal Magent Speaker 2W 8 Ohm 4Pcs](https://smile.amazon.com/gp/product/B0177ABRQ6/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
-* [Veco 28mm 2w 8ohm Bass Speaker](https://www.jqsabers.com/product/veco-28mm-2w-8ohm-base-speaker/)
+* [Veco 28mm 2w 8ohm Bass Speaker](https://www.jqsabers.com/product/veco-28mm-2w-8ohm-base-speaker/) or [eBay](https://www.ebay.com/itm/Veco-28mm-2-watt-8-ohm-Lightsaber-Speaker-X-3/112928536405?epid=22009256539&hash=item1a4b10b755:g:zaMAAOSwevdaBt3Y)
 
 # Misc
 
