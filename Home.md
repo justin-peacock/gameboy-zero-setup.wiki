@@ -1,20 +1,20 @@
 # Parts List
 
 - [Raspberry Pi](#raspberry-pi)
-- Memory Card
-- Case/Shell
-- Buttons
-- Conductive Buttons
-- Screen
-- Screen Bracket
-- 4 Button+ PCB
-- Power Strip
-- Battery
-- Powerboost
-- USB Breakout
-- USB Hub
-- USB DAC
-- Speaker
+- [Memory Card](#memory-card)
+- [Case/Shell](#case)
+- [Buttons](#buttons)
+- [Conductive Buttons](#conductive-buttons)
+- [Screen](#screen)
+- [Screen Bracket](#screen-bracket)
+- [4 Button+ PCB](#4-button-pcb)
+- [Power Strip](#power-strip)
+- [Battery](#battery)
+- [Powerboost](#powerboost)
+- [USB Breakout](#usb-breakout)
+- [USB Hub](#usb-hub)
+- [USB DAC](#usb-dac)
+- [Speaker](#speaker)
 
 ## Raspberry Pi
 
