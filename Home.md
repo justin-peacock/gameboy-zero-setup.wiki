@@ -1,5 +1,21 @@
 # Parts List
 
+- Raspberry Pi
+- Memory Card
+- Case/Shell
+- Buttons
+- Conductive Buttons
+- Screen
+- Screen Bracket
+- 4 Button+ PCB
+- Power Strip
+- Battery
+- Powerboost
+- USB Breakout
+- USB Hub
+- USB DAC
+- Speaker
+
 ## Raspberry Pi
 
 * [PiShop.us](https://www.pishop.us/product/raspberry-pi-zero-w/) - I recently bought from this vendor and shipping was really fast.
@@ -49,8 +65,9 @@ I normally buy 32GB but honestly you can get away with 16GB unless you're loadin
 * [kitsch-bent](http://store.kitsch-bent.com/product/glass-replacement-screens) - Thin 1mm border
 * [RetroPie Handhelds](https://retropiehandhelds.com/product/custom-gameboy-zero-glass-screen-border)
 
-## 4 Button PCB
+## 4 Button+ PCB
 
+* [tinkerBoy](http://www.tinkerboy.xyz/)
 * [8bitoldies](https://smile.amazon.com/Button-Gameboy-DMG-01DIY-Grounds-Game-Boy/dp/B01JKJCQVM/ref=sr_1_1?s=videogames&ie=UTF8&qid=1522158727&sr=1-1&keywords=gameboy+pcb&dpID=4197rU9vjCL&preST=_SX300_QL70_&dpSrc=srch) - fairly inexpensive PCB with fast shipping
 * [common ground dmg button pcb (A/B/X/Y version)](http://store.kitsch-bent.com/product/common-ground-dmg-button-pcb-a-b-x-y-version) - I really like this board since it's has L1/L2/R1/R2 available.
 * [eBay](https://www.ebay.com/itm/Game-Boy-Zero-GameBoy-DMG-01-4-Button-PCB-DIY-Pi-Zero-Mod-Kit-BRAND-NEW/192370500703?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2060353.m2749.l2649) - I recently bought a couple of these. Great price and fast shipping.
