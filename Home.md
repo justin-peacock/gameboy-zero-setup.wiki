@@ -1,6 +1,6 @@
 # Parts List
 
-- Raspberry Pi
+- [Raspberry Pi](#raspberry-pi)
 - Memory Card
 - Case/Shell
 - Buttons
