@@ -11,4 +11,4 @@ Next, go to:
 * Configurations / tools
 * esthemes
 
-Next, scroll down to find "rxbrad/gbz35" and "rxbrad/gbz35-dark" hit Enter to install. Now the theme should show up within RetroPie UI Settings.
+Next, scroll down to find "62 rxbrad/gbz35" and "63 rxbrad/gbz35-dark" hit Enter to install. Now the theme should show up within RetroPie UI Settings.
