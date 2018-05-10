@@ -93,6 +93,11 @@ All these batteries listed will fit in your battery bay without modification.
 
 * [Amazon](https://smile.amazon.com/gp/product/B0183KF7TM/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 
+## Barrel Port
+
+* [Port - Amazon](https://smile.amazon.com/gp/product/B06XSF27Y1/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
+* [Cables - Amazon](https://smile.amazon.com/Onite-Electronics-Adapters-Cables-3-5x1-35mm/dp/B01N2UILL7/ref=pd_bxgy_23_img_2?_encoding=UTF8&pd_rd_i=B01N2UILL7&pd_rd_r=58536de7-5466-11e8-99a4-05b7bd995e6b&pd_rd_w=129o7&pd_rd_wg=HlKMV&pf_rd_i=desktop-dp-sims&pf_rd_m=ATVPDKIKX0DER&pf_rd_p=3914568618330124508&pf_rd_r=Y147NJPM6TFCAZ5H5PPS&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&psc=1&refRID=Y147NJPM6TFCAZ5H5PPS&dpID=51IKyh3mzgL&preST=_SY300_QL70_&dpSrc=detail)
+
 ## USB Hub
 
 * [USB 2.0 High Speed Hub Cable 4-Port (2 Pack)](https://smile.amazon.com/gp/product/B076M3L13R/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - I recommend these to everyone since the board is pretty small and easy to work with.
